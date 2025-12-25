@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.YoStarEN.Arknights",
+    "sha256_cert_fingerprints":
+    ["7C:3F:FE:21:F8:42:25:53:D3:9D:DE:0E:4D:4D:31:FF:E9:B3:58:C9:F9:6C:06:09:A2:D9:3B:05:66:BD:4F:0D"]
+  }
+}]
